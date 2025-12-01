@@ -103,7 +103,7 @@ window.style.backgroundColor = "#444";
 window.style.textShadow = "0 0 4px #fff";
 window.style.fontSize = "13px";
 window.style.position = "absolute";
-window.style.width = "400px";
+window.style.width = "300px";
 window.style.height = "120px";
 window.style.zIndex = 2147483647;
 
