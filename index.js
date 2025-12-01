@@ -103,7 +103,7 @@ window.style.backgroundColor = "#444";
 window.style.textShadow = "0 0 4px #fff";
 window.style.fontSize = "13px";
 window.style.position = "absolute";
-window.style.width = "280px";
+window.style.width = "400px";
 window.style.height = "120px";
 window.style.zIndex = 2147483647;
 
@@ -120,7 +120,7 @@ topBarText.style.top = "50%";
 topBarText.style.left = "8px";
 topBarText.style.transform = "translate(0%, -50%)";
 topBarText.style.fontSize = "16px";
-topBarText.textContent = "SFSMPP (cheezburger0 & french - Note(furry) )";
+topBarText.textContent = "SFSMPP ( cheezburger0 & french )";
 
 const content = document.createElement("div");
 content.style.position = "absolute";
